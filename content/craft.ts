@@ -1,0 +1,67 @@
+export const craftStages = [
+  {
+    id: "consultation",
+    number: "01",
+    title: "Consultation and understanding",
+    image: "/images/consultation.jpg",
+    alt: "Editorial photograph of a consultation. Not a picture of a client of the house.",
+    text: "Every garment begins with a conversation. The occasion, the clothes already worn with confidence, and what this one has to withstand are more useful than a picture of a trend.",
+    points: [
+      "The date, the setting, and how long the garment will be worn.",
+      "Preferences of colour, formality, and detail, heard before they are interpreted.",
+      "A clear account of what the house can make, and what it should not promise.",
+    ],
+  },
+  {
+    id: "fabric",
+    number: "02",
+    title: "Fabric and design selection",
+    image: "/images/founder-fabric.jpg",
+    alt: "Editorial photograph of wool cloth on a work table.",
+    text: "Cloth and design are chosen together. Experience is used to judge weight, colour, and pattern against the occasion, and to find a suitable material from suppliers the house can actually reach.",
+    points: [
+      "Appearance, comfort, and how the cloth is likely to wear.",
+      "A design that belongs to the person, not only to the invitation.",
+      "No claim of a private European cloth library. If the right cloth is not available, that is said.",
+    ],
+  },
+  {
+    id: "measurements",
+    number: "03",
+    title: "Measurements and construction",
+    image: "/images/construction.jpg",
+    alt: "Editorial photograph of a jacket on a dress form.",
+    text: "The measure is taken for one body. Those figures, and the decisions from the consultation, are what the garment is built from. Proportion is watched as the pieces come together.",
+    points: [
+      "Measurements are taken in person, not assumed from a size.",
+      "Construction follows the design that was agreed, and is adjusted if the cloth asks for it.",
+      "The house does not advertise a specialist method it has not been asked to claim.",
+    ],
+  },
+  {
+    id: "fitting",
+    number: "04",
+    title: "Fitting and refinement",
+    image: "/images/fitting-room.jpg",
+    alt: "Editorial photograph of a fitting. Not a picture of a client of the house.",
+    text: "A fitting is where the paper idea meets the person. Balance, comfort, and the details that show in wear are looked at, and the garment is refined from what is seen.",
+    points: [
+      "The fit is judged on the body, not on the hanger.",
+      "Changes are agreed before they are made.",
+      "A wedding or another dated occasion is given enough time for a proper second look.",
+    ],
+  },
+  {
+    id: "finishing",
+    number: "05",
+    title: "Finishing and presentation",
+    image: "/images/finishing.jpg",
+    alt: "Editorial photograph of a finished suit in a fitting room.",
+    text: "The last stage is the appearance of the whole garment: pressing, the small details, and whether it is ready to be worn for the reason it was made.",
+    points: [
+      "Details are checked against what was agreed.",
+      "The garment is presented when that check is quiet.",
+      "Care of the finished clothes can be discussed at the same time.",
+    ],
+  },
+];
